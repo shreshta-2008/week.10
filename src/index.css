@@ -1,0 +1,78 @@
+:root {
+  --gold: #d4af37;
+  --parchment: #e2da9d;
+  --void: #090a0f;
+  --deep-magic: #1b2735;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at bottom, var(--deep-magic) 0%, var(--void) 100%);
+  color: var(--parchment);
+  font-family: 'Crimson Text', serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* The Animated Starfield Background */
+.stars {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+  animation: move-stars 100s linear infinite;
+  z-index: -1;
+  opacity: 0.5;
+}
+
+@keyframes move-stars {
+  from { background-position: 0 0; }
+  to { background-position: 1000px 500px; }
+}
+
+.magic-card {
+  background: rgba(13, 17, 23, 0.85);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+  max-width: 600px;
+  margin: 40px auto;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease;
+}
+
+.magic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 35px rgba(212, 175, 55, 0.4);
+}
+
+button {
+  background: var(--gold);
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  filter: brightness(1.2);
+  transform: scale(1.05);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid var(--gold);
+  color: var(--parchment);
+  border-radius: 4px;
+}

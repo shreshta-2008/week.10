@@ -1,0 +1,64 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navigation Styling */
+.nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(15px);
+  border-bottom: 2px solid #d4af37;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links a {
+  color: #d4af37;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+  text-shadow: 0 0 10px #d4af37;
+}
+
+.auth-status {
+  font-size: 0.8rem;
+  color: #e2da9d;
+  font-style: italic;
+}
+
+/* Form Styles from Exp 7 */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.error-flame {
+  background: rgba(255, 77, 77, 0.1);
+  padding: 5px 10px;
+  border-left: 3px solid #ff4d4d;
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  border-radius: 0 4px 4px 0;
+  text-align: left;
+}
+
+.back-link, .wand-link {
+  color: #d4af37;
+  display: block;
+  margin-top: 15px;
+  text-decoration: underline;
+}
